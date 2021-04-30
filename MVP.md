@@ -22,4 +22,4 @@
 # 6. A Mini Player(2 Days)
 * Users will have the ability to minimize and move around their video as it plays while still having access to the rest of the app
 
-#7. Production README (0.5 days)
+# 7. Production README (0.5 days)
