@@ -10,7 +10,7 @@
 | `updated_at`     |  datetime   |  not null                  |
 * index on `email, unique: true`
 * index on `session_token, unique: true`
-\\Index on foreign keys and things you will frequently search by
+Index on foreign keys and things you will frequently search by
 
 # `Anime`
 |column_name       |  data type  |  details                   |
@@ -33,7 +33,7 @@
 * index on `[:watched_id, :watcher_id], unique: true`
 * `watcher_id` refers to `users`
 * `watched_id` refers to `anime`
-\\This will be a joins table for the many to many relationships of users and anime to create a watchlist
+This will be a joins table for the many to many relationships of users and anime to create a watchlist
 
 `Genres`
 |column_name       |  data type  |  details                   |
@@ -43,6 +43,7 @@
 | `created_at`     |  datetime   |  not null                  |
 | `updated_at`     |  datetime   |  not null                  |
 * index on `name`
+
 `Filter`
 |column_name       |  data type  |  details                   |
 |------------------|-------------|----------------------------|
