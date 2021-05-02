@@ -10,7 +10,7 @@
 | `updated_at`     |  datetime   |  not null                  |
 * index on `email, unique: true`
 * index on `session_token, unique: true`
-Index on foreign keys and things you will frequently search by
+\\Index on foreign keys and things you will frequently search by
 
 # `Anime`
 |column_name       |  data type  |  details                   |
@@ -22,7 +22,7 @@ Index on foreign keys and things you will frequently search by
 * index on `name unique: true`
 * index on `year`
 
-# `Watchlist`
+# `Watchlists`
 |column_name       |  data type  |  details                   |
 |------------------|-------------|----------------------------|
 | `id`             |  integer    |  not null, primary key     |
@@ -33,9 +33,9 @@ Index on foreign keys and things you will frequently search by
 * index on `[:watched_id, :watcher_id], unique: true`
 * `watcher_id` refers to `users`
 * `watched_id` refers to `anime`
-This will be a joins table for the many to many relationships of users and anime to create a watchlist
+\\This will be a joins table for the many to many relationships of users and anime to create a watchlist
 
-`Genres`
+# `Genres`
 |column_name       |  data type  |  details                   |
 |------------------|-------------|----------------------------|
 | `id`             |  integer    |  not null, primary key     |
@@ -44,7 +44,7 @@ This will be a joins table for the many to many relationships of users and anime
 | `updated_at`     |  datetime   |  not null                  |
 * index on `name`
 
-`Filter`
+# `Filters`
 |column_name       |  data type  |  details                   |
 |------------------|-------------|----------------------------|
 | `id`             |  integer    |  not null, primary key     |
@@ -53,10 +53,12 @@ This will be a joins table for the many to many relationships of users and anime
 | `created_at`     |  datetime   |  not null                  |
 | `updated_at`     |  datetime   |  not null                  |
 * index on `filtered_id`
-* index on 'filter_id'
+* index on `filter_id`
 * index on `[:filter_id, :filtered_id], unique: true`
 * `filtered_id` refers to `anime`
 * `filter_id` refers to `genre`
+\\This will be a joins table for the many to many relationships of anime and genres to create a watchlist
+
 
 
 
