@@ -1,6 +1,6 @@
 Welcome to the TRT app!!!
 
-This app is a clone of Vrv.com. Its a streaming app mainly for animes that allows you to stream them from multiple websites.
+This app is a clone of Vrv.com. It's a streaming app mainly for anime that allows you to stream them from multiple websites.
 
 
 
@@ -11,3 +11,5 @@ This app is a clone of Vrv.com. Its a streaming app mainly for animes that allow
 * [MVP list](https://github.com/TahjDev/TRT/wiki/MVP)
 
 * [Schema](https://github.com/TahjDev/TRT/wiki/Schema)
+
+* [Sample State](https://github.com/TahjDev/TRT/wiki/Sample-State)
