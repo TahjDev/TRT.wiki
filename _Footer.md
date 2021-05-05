@@ -1,1 +1,0 @@
-[Schema](https://github.com/TahjDev/TRT/wiki/Schema)
