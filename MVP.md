@@ -8,12 +8,14 @@
 * If input is not valid you will be given an error message accordingly to fix input
 *Users cannot use certain features when not logged in such as adding to watch list or watching content or even adding a cool avatar
 
+# 4. Stored Videos Using AWS(2 days)
+* I'll be storing my videos using a cloud storage service so I can actually store the current users place in videos in memory
+* This will allow users to be able to view the videos as well at the leisure.
+
 # 3. Watchlist(2 days)
 * When a user is logged in they will be able to add anime to their watchlist
 * Users will also be able to keep up with what they've watched as well as keep up with their place in the video
-
-# 4. Stored Videos Using AWS(2 days)
-* I'll be storing my videos using a cloud storage service so I can actually store the current users place in videos in memory
+* This will be separate tab under the things available to the user when you click your profile in the top right
 
 # 5. A Search Feature(1 Day)
 * Users wills be able to search for various anime 
