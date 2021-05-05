@@ -9,3 +9,5 @@ This app is a clone of Vrv.com. Its a streaming app mainly for animes that allow
 
 
 * [MVP](https://github.com/TahjDev/TRT/wiki/MVP)
+
+* [Schema](https://github.com/TahjDev/TRT/wiki/Schema)
