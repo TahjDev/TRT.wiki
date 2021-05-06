@@ -13,3 +13,5 @@ This app is a clone of Vrv.com. It's a streaming app mainly for anime that allow
 * [Schema](https://github.com/TahjDev/TRT/wiki/Schema)
 
 * [Sample State](https://github.com/TahjDev/TRT/wiki/Sample-State)
+
+* [FrontendRoutes](https://github.com/TahjDev/TRT/wiki/Frontend-Routes)
