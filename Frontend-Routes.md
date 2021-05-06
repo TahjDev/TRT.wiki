@@ -35,7 +35,7 @@ The following routes will be defined in the App Component and will render the co
 
 # If logged in:
 * `/`
-  * redirects to `/Viewall`
+  * redirects to `/view`
 * `/watchlist`
   * `AnimeItem`
 * `/editProfile`
