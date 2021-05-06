@@ -1,3 +1,3 @@
 * Root
   * App
-     `* Nav Bar`
+     * `Nav Bar`
