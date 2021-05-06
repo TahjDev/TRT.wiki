@@ -16,9 +16,11 @@ The following routes will be defined in the App Component and will render the co
 
 * `/`
   *`Splash Content`
-    * joinForm`
+    * `joinForm`
+* '/signup
+    * `profileForm`
 
-* `/Login`
+* `/login`
   *`loginForm`
 
 # Either:
@@ -26,6 +28,9 @@ The following routes will be defined in the App Component and will render the co
 * `/view`
    * `AnimeIndex`
       * `animeIndexItem`
+* `/service/:id`
+   * `Service`
+     *  `animeItems`
 * `/anime/:id`
    * `AnimeDetails`
       * `episodeItem`
