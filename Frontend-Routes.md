@@ -23,14 +23,15 @@ The following routes will be defined in the App Component and will render the co
 
 # Either:
 
-* `/Viewall`
+* `/view`
    * `AnimeIndex`
       * `AnimeIndexItem`
-* `/ViewAnime`
+* `/anime/:id`
    * `AnimeDetails`
       * `EpisodeItem`
-* `/ViewEpisode`
+* `/episode/:id`
    * `EpisodeDetails`
+   * `Comments`
 
 # If logged in:
 * `/`
