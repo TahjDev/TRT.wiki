@@ -39,6 +39,8 @@
 | `name`           |  string     |  not null, indexed, unique |
 | `description`    |  text       |  not null                  |
 | `anime_id`       |  integer    |  not null, indexed,        |
+| `started`        |  boolean    |                            |
+| `watch_time`     |  integer    |                            |
 * index on `name unique: true`
 * index on `anime_id`
 
