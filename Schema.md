@@ -12,15 +12,25 @@
 * index on `session_token, unique: true`
 //Index on foreign keys and things you will frequently search by
 
+# `Services`
+|column_name       |  data type  |  details                   |
+|------------------|-------------|----------------------------|
+| `id`             |  integer    |  not null, primary key     |
+| `name`           |  string     |  not null, indexed, unique |
+* index on `name unique: true`
+* index on `year`
+
 # `Anime`
 |column_name       |  data type  |  details                   |
 |------------------|-------------|----------------------------|
 | `id`             |  integer    |  not null, primary key     |
 | `name`           |  string     |  not null, indexed, unique |
 | `description`    |  text       |  not null                  |
-| `year`.          |  text       |  not null, indexed,        |
+| `service_id`     |  integer    |  not null, indexed,        |
+| `year`           |  text       |  not null, indexed,        |
 * index on `name unique: true`
 * index on `year`
+* index on 'service_id'
 
 # `Episodes`
 |column_name       |  data type  |  details                   |
