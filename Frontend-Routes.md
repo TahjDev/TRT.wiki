@@ -1,3 +1,4 @@
 * Root
   * App
-     * `Nav Bar`
+     * `NavBar`
+     * [Main Component]
