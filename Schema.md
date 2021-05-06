@@ -22,12 +22,34 @@
 * index on `name unique: true`
 * index on `year`
 
+# `Episodes`
+|column_name       |  data type  |  details                   |
+|------------------|-------------|----------------------------|
+| `id`             |  integer    |  not null, primary key     |
+| `name`           |  string     |  not null, indexed, unique |
+| `description`    |  text       |  not null                  |
+| `anime_id`       |  integer    |  not null, indexed,        |
+* index on `name unique: true`
+* index on `anime_id`
+
+# `Comments`
+|column_name       |  data type  |  details                   |
+|------------------|-------------|----------------------------|
+| `id`             |  integer    |  not null, primary key     |
+| `username`       |  string     |  not null, indexed, unique |
+| `body`           |  text       |  not null                  |
+| `episode_id`     |  integer    |  not null, indexed,        |
+* index on `name unique: true`
+* index on `episode_id`
+
 # `Watchlists`
 |column_name       |  data type  |  details                   |
 |------------------|-------------|----------------------------|
 | `id`             |  integer    |  not null, primary key     |
 | `watcher_id`     |  integer    |  not null, indexed         |
 | `watched_id`     |  integer    |  not null, indexed         |
+| `created_at`       |  integer    |  not null, indexed         |
+| `updated_id`     |  integer    |  not null, indexed         |
 * index on `watcher_id`
 * index on 'watched_id'
 * index on `[:watched_id, :watcher_id], unique: true`
