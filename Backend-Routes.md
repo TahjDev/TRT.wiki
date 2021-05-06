@@ -13,8 +13,8 @@
 * 'GET /`  `/api/users/:id` - returns the users profile information ie: username and profile picture
 * `POST /`  `/api/users` - signs up a user, and returns current user information
 * `PATCH /` `/api/users/:id` - updates a users' username and profile picture
-note: I don't need a route for watchlists because i'll send that information up with a user using `GET /api/users/:id`.
-qWQW3R
+Note: I don't need a route for watchlists because i'll send that information up with a user using `GET /api/users/:id`.
+
 `# sessions`
 * `POST /`  `/api/sessions` - log a user in and return current user information
 * `DELETE`  `/api/sessions - log out
