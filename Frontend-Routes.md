@@ -14,9 +14,32 @@ The following routes will be defined in the App Component and will render the co
 
 # If not logged in:
 
-`/`
-* `Splash Content`
-    * `JoinForm`
+* `/`
+  *`Splash Content`
+    * JoinForm`
 
-`/Login`
-* `LoginForm`
+* `/Login`
+  *`LoginForm`
+
+# Either:
+
+* `/Viewall`
+   * `AnimeIndex`
+      * `AnimeIndexItem`
+* `/ViewAnime`
+   * `AnimeDetails`
+      * `EpisodeItem`
+* `/ViewEpisode`
+   * `EpisodeDetails`
+
+# If logged in:
+* `/`
+  redirects to `/Viewall`
+
+# Modals
+* UserProfile
+* Search
+
+
+
+   
