@@ -25,3 +25,7 @@
 * Users will have the ability to minimize and move around their video as it plays while still having access to the rest of the app
 
 # 7. Production README (0.5 days)
+
+# BONUS
+# 8. Comments(1 day)
+* Users will be able to leave comments on the videos as well as see other users comments under episodes
