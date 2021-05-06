@@ -16,30 +16,34 @@ The following routes will be defined in the App Component and will render the co
 
 * `/`
   *`Splash Content`
-    * JoinForm`
+    * joinForm`
 
 * `/Login`
-  *`LoginForm`
+  *`loginForm`
 
 # Either:
 
 * `/view`
    * `AnimeIndex`
-      * `AnimeIndexItem`
+      * `animeIndexItem`
 * `/anime/:id`
    * `AnimeDetails`
-      * `EpisodeItem`
+      * `episodeItem`
 * `/episode/:id`
-   * `EpisodeDetails`
-   * `Comments`
+   * `episodeDetails`
+   * `comments`
 
 # If logged in:
 * `/`
   redirects to `/Viewall`
+* '/watchlist'
+  * `AnimeItem`
+* `/editProfile`
+  * `editForm`
 
 # Modals
-* UserProfile
-* Search
+* userProfile
+* search
 
 
 
