@@ -21,7 +21,9 @@ note: I don't need a route for watchlists because i'll send that information up 
 
 `##  anime`
 * `GET /` `/api/anime` - gets all anime
-Note: we don't need a specific anime because that will be return with `GET /api/anime/episodes`
+Note: I don't need a specific anime because that will be return with `GET /api/anime/episodes`
+Note: I don't need the specific streaming service because I will send that up with * `GET /` `/api/anime` - gets all anime
+
 
 `##  episodes`
 * `GET /` `/api/anime/episodes` - gets all the episodes for a specific anime
