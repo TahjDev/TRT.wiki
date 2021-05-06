@@ -5,4 +5,18 @@
 * Root
   * App
      * `NavBar`
-     * [Main Component]
+     * [ Main Component ]
+
+
+***
+
+The following routes will be defined in the App Component and will render the components as the `[Main Component]` above. 
+
+# If not logged in:
+
+`/`
+* `Splash Content`
+    * `JoinForm`
+
+`/Login`
+* `LoginForm`
