@@ -10,7 +10,7 @@
 ##  API Endpoints
 
 `##  users`
-* 'GET /`  `/api/users/:id` - returns the users profile information ie: username and profile picture
+* `GET /`  `/api/users/:id` - returns the users profile information ie: username and profile picture
 * `POST /`  `/api/users` - signs up a user, and returns current user information
 * `PATCH /` `/api/users/:id` - updates a users' username and profile picture
 
