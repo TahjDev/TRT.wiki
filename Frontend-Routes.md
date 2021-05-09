@@ -15,9 +15,7 @@ The following routes will be defined in the App Component and will render the co
 # If not logged in:
 
 * `/`
-  *`Splash Content`
-    * `joinForm`
-* '/signup
+   * `signup`
     * `profileForm`
 
 * `/login`
