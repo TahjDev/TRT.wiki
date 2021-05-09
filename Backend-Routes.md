@@ -4,7 +4,7 @@
 
 ##  HTML
 
-* `Get /` `StaticPagesController#root`
+* `GET /` `StaticPagesController#root`
 
 
 ##  API Endpoints
@@ -13,6 +13,7 @@
 * 'GET /`  `/api/users/:id` - returns the users profile information ie: username and profile picture
 * `POST /`  `/api/users` - signs up a user, and returns current user information
 * `PATCH /` `/api/users/:id` - updates a users' username and profile picture
+
 Note: I don't need a route for watchlists because i'll send that information up with a user using `GET /api/users/:id`.
 
 `# sessions`
@@ -21,7 +22,8 @@ Note: I don't need a route for watchlists because i'll send that information up 
 
 `##  anime`
 * `GET /` `/api/anime` - gets all anime
-Note: I don't need a specific anime because that will be return with `GET /api/anime/episodes`
+
+Note: I don't need a specific anime because that will be returned with `GET /api/anime/episodes`
 Note: I don't need the specific streaming service because I will send that up with * `GET /` `/api/anime` - gets all anime
 
 
