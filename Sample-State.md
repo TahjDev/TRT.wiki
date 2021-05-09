@@ -98,8 +98,8 @@
             } 
         },
         ui: {
-            modal: 
-            loading: 
+            modal: search
+            loading: true
         },
         errors: {
             login: [incorrect username or password],
