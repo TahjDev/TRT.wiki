@@ -19,7 +19,7 @@ The following routes will be defined in the App Component and will render the co
     * `profileForm`
 
 * `/login`
-  *`loginForm`
+  * `loginForm`
 
 # Either:
 
