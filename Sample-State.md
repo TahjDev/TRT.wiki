@@ -82,17 +82,17 @@
             }
             filters: {
                 1: {
-                    filtered_id: 3,
+                    filteredId: 3,
                     filterId: 1
 
                 },
                 2: {
-                    filtered_id: 1,
+                    filteredId: 1,
                     filterId: 2
 
                 },
                 3: {
-                    filteredID: 2,
+                    filteredId: 2,
                     filterId: 2
                 }
             } 
