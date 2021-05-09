@@ -65,7 +65,7 @@
                     watchedId: 3 
                 }
             }
-            Genres: {
+            genres: {
                 1: {
                     id: 1,
                     name: shonen,
